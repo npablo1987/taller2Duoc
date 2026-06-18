@@ -1,0 +1,9 @@
+12|Chile|Santiago|Español|Peso|America
+13|Colombia|Bogota|Español|Peso|America
+14|Peru|Lima|Español|Peso|America
+15|Ecuador|Quito|Español|Peso|America
+16|Bolivia|La Paz|Español|Peso|America
+17|Argentina|Buenos Aires|Español|Peso|America
+18|Brasil|Brasilia|Portugues|Peso|America
+
+
